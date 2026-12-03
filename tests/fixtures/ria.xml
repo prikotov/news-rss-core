@@ -1,0 +1,964 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:rambler="http://news.rambler.ru" xmlns:mailru="http://news.mail.ru/" version="2.0">
+  <channel>
+    <title>РИА Новости</title>
+    <link>https://ria.ru</link>
+    <language>ru</language>
+    <copyright>RIA Novosti</copyright>
+    <item>
+      <title>Воробьев осмотрел Единый центр поддержки бойцов СВО и их семей в Химках</title>
+      <link>https://ria.ru/20261203/tsentr-2135969914.html</link>
+      <guid>https://ria.ru/20261203/tsentr-2135969914.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:53:29 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В Новороссийске захоронили останки погибших защитников Кубани</title>
+      <link>https://ria.ru/20261203/zakhoronenie-2135969808.html</link>
+      <guid>https://ria.ru/20261203/zakhoronenie-2135969808.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:53:23 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Российский моряк, найденный погибшим в Китае, упал в воду в шторм</title>
+      <link>https://ria.ru/20261203/kitaj-2135969657.html</link>
+      <guid>https://ria.ru/20261203/kitaj-2135969657.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:53:19 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/20464/24/204642416_16:0:1138:631_650x0_80_0_0_5bb17ece478920c630ee6ca104c0e123.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Захарова рассказала о контактах с семьей задержанного в США журналиста</title>
+      <link>https://ria.ru/20261203/akinchenko-2135969063.html</link>
+      <guid>https://ria.ru/20261203/akinchenko-2135969063.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:51:01 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Жителя Тульской области будут судить за конфликт в отделении соцфонда</title>
+      <link>https://ria.ru/20261203/sud-2135968401.html</link>
+      <guid>https://ria.ru/20261203/sud-2135968401.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:50:10 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e5/09/0f/1750138064_0:320:3072:2048_650x0_80_0_0_ab1e6b8ccec3e51db740ba452ab744e3.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В Эстонии вынесли приговор украинцу за контрабанду сигарет</title>
+      <link>https://ria.ru/20261203/estonija-2135968239.html</link>
+      <guid>https://ria.ru/20261203/estonija-2135968239.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:50:08 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e5/03/13/1602027599_1:0:3640:2047_650x0_80_0_0_f53b744a2b49a1c0f6a77373e47222f4.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Фигуристы проведут открытые тренировки на катке в "Лужниках"</title>
+      <link>https://ria.ru/20261203/katok-2135848535.html</link>
+      <guid>https://ria.ru/20261203/katok-2135848535.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:50:00 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В Нижегородской области два рыбака погибли, провалившись под лед</title>
+      <link>https://ria.ru/20261203/rybak-2135967989.html</link>
+      <guid>https://ria.ru/20261203/rybak-2135967989.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:49:38 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e8/03/02/1930651503_0:662:1664:1598_650x0_80_0_0_1c092c242e576d00fe25f99f4ccc61bb.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Копылов заменит Шару Буллета в поединке с Адесаньей на турнире UFC</title>
+      <link>https://ria.ru/20261203/kopylov-2135967708.html</link>
+      <guid>https://ria.ru/20261203/kopylov-2135967708.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:48:59 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Советник Зеленского признал неспособность ВСУ противостоять российским БПЛА</title>
+      <link>https://ria.ru/20261203/ukraina-2135966547.html</link>
+      <guid>https://ria.ru/20261203/ukraina-2135966547.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:47:19 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В Финляндии запаниковали из-за разговора Макрона и Бернема о России</title>
+      <link>https://ria.ru/20261203/razgovor-2135966222.html</link>
+      <guid>https://ria.ru/20261203/razgovor-2135966222.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:46:27 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В Совфеде предупредили, чем могут обернуться попытки блокады Калининграда</title>
+      <link>https://ria.ru/20261203/kaliningrad-2135965733.html</link>
+      <guid>https://ria.ru/20261203/kaliningrad-2135965733.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:44:54 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/96400/42/964004296_0:214:3078:1945_650x0_80_0_0_d54f85e7934614f352a34f65dbe0cc13.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В Днепропетровске снова прогремел взрыв</title>
+      <link>https://ria.ru/20261203/dnepropetrovsk-2135964885.html</link>
+      <guid>https://ria.ru/20261203/dnepropetrovsk-2135964885.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:42:56 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>ПСБ и "Интеграция" договорились о сотрудничестве в интересах АПК</title>
+      <link>https://ria.ru/20261203/psb-2135964714.html</link>
+      <guid>https://ria.ru/20261203/psb-2135964714.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:42:51 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/09/1d/2120979275_121:0:3447:1871_650x0_80_0_0_958516f546d1d65c56642ae4101f2d53.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Египетский политик заявил о последствиях затягивания конфликта на Украине</title>
+      <link>https://ria.ru/20261203/ukraina-2135963967.html</link>
+      <guid>https://ria.ru/20261203/ukraina-2135963967.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:41:56 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e9/0c/0c/2061679052_0:155:3071:1882_650x0_80_0_0_61f75bd0d30000e2edbdfaf6a3c6b6f7.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Макрон и Бернем ведут Европу по пути самоуничтожения, считает аналитик</title>
+      <link>https://ria.ru/20261203/analitik-2135963753.html</link>
+      <guid>https://ria.ru/20261203/analitik-2135963753.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:41:29 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Парламентарии приняли бюджет Карелии на 2027 год</title>
+      <link>https://ria.ru/20261203/byudzhet-2135963595.html</link>
+      <guid>https://ria.ru/20261203/byudzhet-2135963595.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:41:26 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Урегулирование на Украине повлечет ослабление санкций, заявил Косачев</title>
+      <link>https://ria.ru/20261203/kosachev-2135963389.html</link>
+      <guid>https://ria.ru/20261203/kosachev-2135963389.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:41:12 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/04/18/2088750183_0:31:2948:1689_650x0_80_0_0_670d28c60995edaad50abebd73cb6b0e.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Житель Калининграда получил 18 лет колонии за убийство в 2005 году</title>
+      <link>https://ria.ru/20261203/sud-2135962519.html</link>
+      <guid>https://ria.ru/20261203/sud-2135962519.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:38:13 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/31406/22/314062221_0:91:3235:1911_650x0_80_0_0_4bbae399dceea3d571fbaf9e9cfbe033.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Польша не будет самостоятельно сбивать ракеты над Украиной</title>
+      <link>https://ria.ru/20261203/polsha-2135961999.html</link>
+      <guid>https://ria.ru/20261203/polsha-2135961999.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:37:09 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e7/05/02/1869255142_0:322:3067:2047_650x0_80_0_0_96ebf64deee6b81ae63f5e2229f9b378.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В МИД напомнили США об отказе в выдаче виз журналистам "России сегодня"</title>
+      <link>https://ria.ru/20261203/zaharova-2135961804.html</link>
+      <guid>https://ria.ru/20261203/zaharova-2135961804.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:36:28 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e6/08/09/1808300480_0:166:3072:1894_650x0_80_0_0_e6a9e2e3b7ce9fd85509e465dc7f4596.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Окладникова рассказала о главной задаче на новом посту</title>
+      <link>https://ria.ru/20261203/okladnikova-2135961609.html</link>
+      <guid>https://ria.ru/20261203/okladnikova-2135961609.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:36:21 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0c/03/2135941687_0:163:3098:1905_650x0_80_0_0_45880741839eca47b666a92e2a171725.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Врач рассказал, почему нельзя переносить простуду на ногах</title>
+      <link>https://ria.ru/20261203/terapevt-2135961454.html</link>
+      <guid>https://ria.ru/20261203/terapevt-2135961454.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:36:14 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e5/01/0b/1592601623_0:63:1500:907_650x0_80_0_0_cca007d3998fdbffb059697d4d684d2c.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Фатеев обозначил перспективы партнерства выставочной и туристической сфер</title>
+      <link>https://ria.ru/20261203/partnerstvo-2135961311.html</link>
+      <guid>https://ria.ru/20261203/partnerstvo-2135961311.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:35:48 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Путин разрешил БМ-банку сделки с акциями 19 компаний Otkritie Ltd</title>
+      <link>https://ria.ru/20261203/putin-2135960978.html</link>
+      <guid>https://ria.ru/20261203/putin-2135960978.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:34:21 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e6/08/09/1808332726_0:296:3048:2011_650x0_80_0_0_a05c2b0f3771fadf35d834a57be82ca4.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В Италии заявили о безрассудстве Франции и Британии в отношении России</title>
+      <link>https://ria.ru/20261203/italija-2135959740.html</link>
+      <guid>https://ria.ru/20261203/italija-2135959740.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:32:39 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Немецкий политик заявил о праве России защищать Калининград</title>
+      <link>https://ria.ru/20261203/germanija-2135959554.html</link>
+      <guid>https://ria.ru/20261203/germanija-2135959554.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:31:57 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/09/07/2116131749_0:0:2939:1653_650x0_80_0_0_1d239740c2d31ab3d3fca35bbb8b50a5.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>ВС России поразили две электроподстанции, питавшие предприятия ВПК Украины</title>
+      <link>https://ria.ru/20261203/spetsoperatsiya-2135958446.html</link>
+      <guid>https://ria.ru/20261203/spetsoperatsiya-2135958446.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:31:47 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0b/1b/2134387961_0:205:3071:1932_650x0_80_0_0_6ac19a1211a7664a9e8ad65d5352b9e9.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>ВС России ударили по ЦОДу в Киевской области, используемому в интересах ВСУ</title>
+      <link>https://ria.ru/20261203/tsod-2135957939.html</link>
+      <guid>https://ria.ru/20261203/tsod-2135957939.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:30:59 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e8/04/09/1938918626_0:0:1945:1094_650x0_80_0_0_c72b14833dc0e863b6b2e0e9b6aa9979.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Футзальный клуб "Торпедо" ищет астролога за 200 тысяч рублей</title>
+      <link>https://ria.ru/20261203/torpedo-2135957799.html</link>
+      <guid>https://ria.ru/20261203/torpedo-2135957799.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:30:45 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/03/19/2082812689_126:204:1929:1218_650x0_80_0_0_82c2a40ba226b3b84e11428aa2322a2c.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Ливан примет чемпионат Азии по горнолыжному спорту в 2028 году</title>
+      <link>https://ria.ru/20261203/livan-2135957610.html</link>
+      <guid>https://ria.ru/20261203/livan-2135957610.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:30:39 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e6/01/1b/1769751400_0:160:3072:1888_650x0_80_0_0_7a44bd3ec5581f34b360334840400605.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Экс-премьер Польши предостерег от идеи сбивать ракеты над Украиной</title>
+      <link>https://ria.ru/20261203/moravetskij-2135957390.html</link>
+      <guid>https://ria.ru/20261203/moravetskij-2135957390.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:29:28 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>ВС России поразили цех по производству беспилотников в Одесской области</title>
+      <link>https://ria.ru/20261203/ukraina-2135957306.html</link>
+      <guid>https://ria.ru/20261203/ukraina-2135957306.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:29:23 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0c/03/2135938580_0:16:3068:1742_650x0_80_0_0_8759b746fa9ba720621b41ae5b216170.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Российские военные поразили в Черном море судно с грузами для ВСУ</title>
+      <link>https://ria.ru/20261203/sudno-2135957048.html</link>
+      <guid>https://ria.ru/20261203/sudno-2135957048.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:27:31 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e8/03/1a/1935890812_0:321:3072:2048_650x0_80_0_0_559a7e33cf6d2df59b0112ca46de2c86.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>ЦБ установил официальные курсы валют на пятницу</title>
+      <link>https://ria.ru/20261203/kurs-2135956890.html</link>
+      <guid>https://ria.ru/20261203/kurs-2135956890.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:26:42 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/92882/58/928825815_0:117:4620:2716_650x0_80_0_0_c259662740e8d05a88b908ccdcd62015.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Окладникова пообещала повысить эффективность мониторинга госзаказа</title>
+      <link>https://ria.ru/20261203/monitoring-2135956683.html</link>
+      <guid>https://ria.ru/20261203/monitoring-2135956683.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:26:40 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0c/03/2135941687_0:163:3098:1905_650x0_80_0_0_45880741839eca47b666a92e2a171725.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>ВС России не стал пересматривать взыскание с Google Ireland</title>
+      <link>https://ria.ru/20261203/vs-2135956472.html</link>
+      <guid>https://ria.ru/20261203/vs-2135956472.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:26:29 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В США оценили вероятность эскалации конфликта на Украине</title>
+      <link>https://ria.ru/20261203/ssha-2135956281.html</link>
+      <guid>https://ria.ru/20261203/ssha-2135956281.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:25:55 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В екатеринбургской школе в руках у пятиклассника взорвался пауэрбанк</title>
+      <link>https://ria.ru/20261203/pauerbank-2135956065.html</link>
+      <guid>https://ria.ru/20261203/pauerbank-2135956065.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:25:40 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Умер актер из фильма "Генерал" Федор Казаков</title>
+      <link>https://ria.ru/20261203/kazakov-2135955856.html</link>
+      <guid>https://ria.ru/20261203/kazakov-2135955856.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:25:21 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Дети из семьи в Вологде, где умерла девочка, встретят Новый год с опекуном</title>
+      <link>https://ria.ru/20261203/deti-2135955220.html</link>
+      <guid>https://ria.ru/20261203/deti-2135955220.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:23:06 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>МИД Франции попытался высмеять публикацию о разговоре Макрона и Бернема</title>
+      <link>https://ria.ru/20261203/frantsiya-2135954566.html</link>
+      <guid>https://ria.ru/20261203/frantsiya-2135954566.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:22:31 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Глава Росмолодежи исполнит мечты троих детей — участников "Елки желаний"</title>
+      <link>https://ria.ru/20261203/elka-2135953948.html</link>
+      <guid>https://ria.ru/20261203/elka-2135953948.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:22:00 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e4/0b/0b/1584074458_0:161:3069:1887_650x0_80_0_0_c19a9b60578c9bd3394fca8eda1f8ab0.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Джигурда рассказал, что не планирует получать пенсию</title>
+      <link>https://ria.ru/20261203/dzhigurda-2135953746.html</link>
+      <guid>https://ria.ru/20261203/dzhigurda-2135953746.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:21:28 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0c/03/2135882507_0:0:3323:1869_650x0_80_0_0_cfc90f2a5cacc5962bf715c4c3ad68d9.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В Турции оценивают ущерб после землетрясения</title>
+      <link>https://ria.ru/20261203/turtsija-2135953487.html</link>
+      <guid>https://ria.ru/20261203/turtsija-2135953487.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:20:58 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В Киеве демонтировали памятник советским танкистам</title>
+      <link>https://ria.ru/20261203/kiev-2135952968.html</link>
+      <guid>https://ria.ru/20261203/kiev-2135952968.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:19:47 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Киев все еще не забрал 167 пленных из списка 2025 года, заявил Мединский</title>
+      <link>https://ria.ru/20261203/kiev-2135952788.html</link>
+      <guid>https://ria.ru/20261203/kiev-2135952788.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:19:32 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e9/06/16/2024670797_0:0:2970:1671_650x0_80_0_0_398e5da28ce3b0c167e1fcdd0c347a20.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Сын Уоррена Баффетта рассказал, как дети миллиардера строили свою жизнь</title>
+      <link>https://ria.ru/20261203/baffett-2135952258.html</link>
+      <guid>https://ria.ru/20261203/baffett-2135952258.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:19:15 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Переславский фестиваль "За морями, за лесами" признан лучшим турсобытием</title>
+      <link>https://ria.ru/20261203/festival-2135952132.html</link>
+      <guid>https://ria.ru/20261203/festival-2135952132.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:18:45 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/06/18/2100829023_0:2:2859:1610_650x0_80_0_0_8f0eeb17156efae48079660843c2a1c4.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В США резко высказались о разговоре Макрона и Бернема о России</title>
+      <link>https://ria.ru/20261203/ssha-2135950991.html</link>
+      <guid>https://ria.ru/20261203/ssha-2135950991.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:17:28 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В Днепропетровске прогремел взрыв</title>
+      <link>https://ria.ru/20261203/vzryv-2135949663.html</link>
+      <guid>https://ria.ru/20261203/vzryv-2135949663.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:15:31 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>"АвтоВАЗ" объявил о скидках на все модели Lada в декабре</title>
+      <link>https://ria.ru/20261203/avtovaz-2135948628.html</link>
+      <guid>https://ria.ru/20261203/avtovaz-2135948628.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:13:20 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/03/17/2082430102_0:160:3072:1888_650x0_80_0_0_de487f3194f290d89a8e130fc91ae49b.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Политолог прокомментировал стенограмму разговора Макрона и Бернема</title>
+      <link>https://ria.ru/20261203/makron-bernem-2135948302.html</link>
+      <guid>https://ria.ru/20261203/makron-bernem-2135948302.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:12:14 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В Саратовской области сняли с продажи зараженную червями рыбу</title>
+      <link>https://ria.ru/20261203/ryba-2135946740.html</link>
+      <guid>https://ria.ru/20261203/ryba-2135946740.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:09:21 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e4/02/13/1564972167_0:320:3072:2048_650x0_80_0_0_6d856d05badb3b72bfb6e92dedbba0b4.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Путин отметил широкий круг обязанностей Окладниковой</title>
+      <link>https://ria.ru/20261203/putin-2135946480.html</link>
+      <guid>https://ria.ru/20261203/putin-2135946480.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:09:08 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0c/03/2135941687_0:163:3098:1905_650x0_80_0_0_45880741839eca47b666a92e2a171725.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Джигурда рассказал, что врачи заподозрили у него опухоль в области живота</title>
+      <link>https://ria.ru/20261203/dzhigurda-2135946015.html</link>
+      <guid>https://ria.ru/20261203/dzhigurda-2135946015.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:07:35 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0c/03/2135882507_0:0:3323:1869_650x0_80_0_0_cfc90f2a5cacc5962bf715c4c3ad68d9.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В Ростовской области нашли тела мужчин, провалившихся под лед</title>
+      <link>https://ria.ru/20261203/tela-2135945795.html</link>
+      <guid>https://ria.ru/20261203/tela-2135945795.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:06:11 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e8/03/02/1930651503_0:662:1664:1598_650x0_80_0_0_1c092c242e576d00fe25f99f4ccc61bb.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В США оценили затягивание конфликта на Украине Европой</title>
+      <link>https://ria.ru/20261203/ssha-2135945427.html</link>
+      <guid>https://ria.ru/20261203/ssha-2135945427.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:05:16 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/155212/69/1552126908_0:159:3077:1889_650x0_80_0_0_a58f501e1778c435ca3cbf54df71124b.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>"Купибилет" прокомментировал сообщения о списании денег с карт клиентов</title>
+      <link>https://ria.ru/20261203/kupibilet-2135945048.html</link>
+      <guid>https://ria.ru/20261203/kupibilet-2135945048.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:04:38 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/155280/88/1552808866_0:159:3077:1889_650x0_80_0_0_c37213176b0328c1c5aa160367eff362.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Трамп назвал решение не присуждать ему Нобелевскую премию мира позором</title>
+      <link>https://ria.ru/20261203/tramp-2135944855.html</link>
+      <guid>https://ria.ru/20261203/tramp-2135944855.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:03:53 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В МИД объяснили, зачем Запад "списывает в утиль" пакты по правам человека</title>
+      <link>https://ria.ru/20261203/mid-2135944123.html</link>
+      <guid>https://ria.ru/20261203/mid-2135944123.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:01:26 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В Ленинградском зоопарке у львинохвостых макак родился детеныш</title>
+      <link>https://ria.ru/20261203/detenysh-2135943941.html</link>
+      <guid>https://ria.ru/20261203/detenysh-2135943941.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 17:00:54 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Путин наградил посла России в Нидерландах орденом почета</title>
+      <link>https://ria.ru/20261203/putin-2135943353.html</link>
+      <guid>https://ria.ru/20261203/putin-2135943353.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:59:06 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Академик РАН предложил новый подход к изучению аутизма</title>
+      <link>https://ria.ru/20261203/akademik-2135942482.html</link>
+      <guid>https://ria.ru/20261203/akademik-2135942482.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:58:02 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Эксперт объяснил, зачем Киев вычеркивает своих солдат из обменных списков</title>
+      <link>https://ria.ru/20261203/plennye-2135942068.html</link>
+      <guid>https://ria.ru/20261203/plennye-2135942068.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:57:44 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/08/19/2113026375_0:318:3076:2048_650x0_80_0_0_21afa0a3f4f270659e1c095eaf1b154a.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Пашинян заявил, что не обсуждал с Путиным цену на газ для Армении</title>
+      <link>https://ria.ru/20261203/pashinjan-2135941830.html</link>
+      <guid>https://ria.ru/20261203/pashinjan-2135941830.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:57:20 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/08/07/2109548218_0:0:3070:1727_650x0_80_0_0_008c6cada7e6e80e5df4f86921437a49.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Ямаль получил травму бедра и вернется к тренировкам в конце года</title>
+      <link>https://ria.ru/20261203/yamal-2135941162.html</link>
+      <guid>https://ria.ru/20261203/yamal-2135941162.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:54:51 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Захарова рассказала, что нужно для работы в сфере СМИ</title>
+      <link>https://ria.ru/20261203/zaharova-2135940981.html</link>
+      <guid>https://ria.ru/20261203/zaharova-2135940981.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:54:25 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Родители ямальских школьников приобрели 1,7 тыс авиабилетов по спецтарифу</title>
+      <link>https://ria.ru/20261203/aviabilety-2135940859.html</link>
+      <guid>https://ria.ru/20261203/aviabilety-2135940859.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:54:10 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/155985/11/1559851181_0:133:3172:1917_650x0_80_0_0_9483c3a0b469628d89946ccc252811c2.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>ФРГ встретит зиму с самым низким запасом газа в истории, сообщил "Газпром"</title>
+      <link>https://ria.ru/20261203/ekonomika-2135940667.html</link>
+      <guid>https://ria.ru/20261203/ekonomika-2135940667.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:53:15 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Нутрициолог назвал самые полезные блюда новогоднего стола</title>
+      <link>https://ria.ru/20261203/stol-2135939618.html</link>
+      <guid>https://ria.ru/20261203/stol-2135939618.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:50:51 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Захарова прокомментировала провокацию против журналиста Первого канала</title>
+      <link>https://ria.ru/20261203/zaharova-2135939311.html</link>
+      <guid>https://ria.ru/20261203/zaharova-2135939311.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:50:25 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Первые "зарплаты" бабушкам назначены в Кировской области</title>
+      <link>https://ria.ru/20261203/zarplaty-2135939168.html</link>
+      <guid>https://ria.ru/20261203/zarplaty-2135939168.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:49:20 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e7/09/0b/1895497440_0:311:2730:1847_650x0_80_0_0_ba695ee0e3b1fb8e4d980f9bcb7498ea.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Путин провел встречу с вице-премьером Окладниковой</title>
+      <link>https://ria.ru/20261203/putin-2135938892.html</link>
+      <guid>https://ria.ru/20261203/putin-2135938892.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:48:03 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Захарова объяснила, чем журналисты похожи на дипломатов</title>
+      <link>https://ria.ru/20261203/zaharova-2135938701.html</link>
+      <guid>https://ria.ru/20261203/zaharova-2135938701.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:47:26 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Женская сборная России стала четвертой в эстафете 4х200 метров на ЧМ</title>
+      <link>https://ria.ru/20261203/sbornaya-2135938412.html</link>
+      <guid>https://ria.ru/20261203/sbornaya-2135938412.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:46:59 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0c/03/2135937917_0:0:3174:1786_650x0_80_0_0_300a2f6e994d5a16238957d8aa809522.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Народный фронт передал белгородским медикам противоосколочные жилеты</title>
+      <link>https://ria.ru/20261203/zhilety-2135938298.html</link>
+      <guid>https://ria.ru/20261203/zhilety-2135938298.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:46:41 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0a/06/2122500908_0:132:3148:1903_650x0_80_0_0_b9c73fa01af786a8153c5682a9adb533.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Глава МИД Киргизии заявил о несправедливости односторонних санкций</title>
+      <link>https://ria.ru/20261203/kirgiziya-2135938056.html</link>
+      <guid>https://ria.ru/20261203/kirgiziya-2135938056.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:45:56 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e8/0b/15/1985050589_0:176:3087:1912_650x0_80_0_0_c9967298043be9036022e6a4bf533ece.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В Энергодаре мирный житель пострадал при атаке ВСУ на магазин</title>
+      <link>https://ria.ru/20261203/energodar-2135937732.html</link>
+      <guid>https://ria.ru/20261203/energodar-2135937732.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:44:53 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e6/0c/13/1839667853_0:0:2948:1659_650x0_80_0_0_049ecdb557460f7d02bf123d48f252bb.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>"Локомотив" обыграл "Кузбасс" в матче чемпионата России по волейболу</title>
+      <link>https://ria.ru/20261203/volejbol-2135937552.html</link>
+      <guid>https://ria.ru/20261203/volejbol-2135937552.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:44:19 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>МИД рассказал о ситуации с российскими журналистами в США</title>
+      <link>https://ria.ru/20261203/rossija-2135937219.html</link>
+      <guid>https://ria.ru/20261203/rossija-2135937219.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:42:30 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/0a/03/2121993689_0:30:2832:1622_650x0_80_0_0_f9bf35c3e57bd684c2e2f234b7944179.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Захарова обвинила США в затягивании продления виз российским журналистам</title>
+      <link>https://ria.ru/20261203/zakharova-2135936889.html</link>
+      <guid>https://ria.ru/20261203/zakharova-2135936889.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:42:10 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Пресс-конференция по итогам визита премьер-министра Пакистана в РФ</title>
+      <link>https://ria.ru/20261203/pakistan-2135936831.html</link>
+      <guid>https://ria.ru/20261203/pakistan-2135936831.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:41:44 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>ООН и ЮНЕСКО должны дать оценку задержанию Акинченко, заявила Захарова</title>
+      <link>https://ria.ru/20261203/oon-2135936650.html</link>
+      <guid>https://ria.ru/20261203/oon-2135936650.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:40:39 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Чекунков назвал атомный ледокольный флот национальным достоянием России</title>
+      <link>https://ria.ru/20261203/chekunkov-2135936508.html</link>
+      <guid>https://ria.ru/20261203/chekunkov-2135936508.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:40:22 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e9/06/13/2023813732_0:85:3072:1813_650x0_80_0_0_9bf66de430095581a4d1395d8dc9914f.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>ВСУ пытались сорвать прямую линию с жителями Херсонской области</title>
+      <link>https://ria.ru/20261203/vsu-2135936335.html</link>
+      <guid>https://ria.ru/20261203/vsu-2135936335.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:40:00 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Мироманов перешел из СКА в "Спартак" в обмен на Филина</title>
+      <link>https://ria.ru/20261203/mriomanov-2135936208.html</link>
+      <guid>https://ria.ru/20261203/mriomanov-2135936208.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:39:54 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/09/0a/2116921540_0:0:2629:1479_650x0_80_0_0_65a2293b82815a4347c9ec3a5d3aba12.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Пресс-конференция к 35-летию подписания Беловежских соглашений</title>
+      <link>https://ria.ru/20261203/soglashenie-2135935993.html</link>
+      <guid>https://ria.ru/20261203/soglashenie-2135935993.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:39:07 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>Семь ДТП затруднили движение на Киевском шоссе из Калуги в Москву</title>
+      <link>https://ria.ru/20261203/dtp-2135935835.html</link>
+      <guid>https://ria.ru/20261203/dtp-2135935835.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:38:51 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+    <item>
+      <title>В Британии встревожились после "леденящих душу" слов Медведева</title>
+      <link>https://ria.ru/20261203/medvedev-2135935521.html</link>
+      <guid>https://ria.ru/20261203/medvedev-2135935521.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:38:27 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07ea/02/05/2072374557_0:71:3015:1767_650x0_80_0_0_27b8c306ed17a0d3092484e9a084553f.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В Петербурге вынесли приговор мужчине, выстрелившему в подростка-музыканта</title>
+      <link>https://ria.ru/20261203/prigovor-2135935332.html</link>
+      <guid>https://ria.ru/20261203/prigovor-2135935332.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:37:43 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/153104/45/1531044588_0:0:3282:1847_650x0_80_0_0_bb5fabcccffac6a28ade89806eac108b.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>МИД предупредил США о последствиях задержания журналиста Первого канала</title>
+      <link>https://ria.ru/20261203/mid-2135934630.html</link>
+      <guid>https://ria.ru/20261203/mid-2135934630.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:34:10 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e5/02/0f/1597514210_0:3:3190:1797_650x0_80_0_0_5b594cb725cfabb99b293bbdc63bc426.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Толстой оценил содержание стенограммы разговора Макрона и Бернема</title>
+      <link>https://ria.ru/20261203/gosduma-2135933761.html</link>
+      <guid>https://ria.ru/20261203/gosduma-2135933761.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:31:59 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e8/06/12/1953634335_0:120:2849:1724_650x0_80_0_0_ef1d075a8f85502816c7c217e8d80b1e.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>США проявляют агрессию в адрес российских корреспондентов, заявили в МИД</title>
+      <link>https://ria.ru/20261203/mid-2135931697.html</link>
+      <guid>https://ria.ru/20261203/mid-2135931697.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:30:13 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e9/02/0a/1998383030_0:0:3641:2048_650x0_80_0_0_48001053713ab0adbecff1e1ffd86fb4.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Российская боксерша завоевала золото финала Кубка мира в Ташкенте</title>
+      <link>https://ria.ru/20261203/medenova-2135931463.html</link>
+      <guid>https://ria.ru/20261203/medenova-2135931463.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:29:06 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e9/0c/05/2060231605_0:46:3145:1815_650x0_80_0_0_2ff7ecfee8dc17393439f2918319ce83.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>МИД считает неправомерным задержание российского журналиста в США</title>
+      <link>https://ria.ru/20261203/zhurnalist-2135928351.html</link>
+      <guid>https://ria.ru/20261203/zhurnalist-2135928351.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:28:05 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e9/0c/01/2058957726_0:0:3072:1728_650x0_80_0_0_2a3e2494c414763d69ca8b22bfe4b345.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>В Госдуме предложили ввести бесплатную парковку на Новый год по всей России</title>
+      <link>https://ria.ru/20261203/parkovka-2135928176.html</link>
+      <guid>https://ria.ru/20261203/parkovka-2135928176.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:27:48 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/148179/81/1481798178_0:154:3072:1882_650x0_80_0_0_4d4b76149d64bc4edba58b298bfa028f.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>МИД выразил возмущение допросом супруги задержанного в США журналиста</title>
+      <link>https://ria.ru/20261203/akinchenko-2135919409.html</link>
+      <guid>https://ria.ru/20261203/akinchenko-2135919409.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:25:55 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e9/09/01/2038890295_0:0:2730:1536_650x0_80_0_0_7823aafd33b3be6822fe83e04f650e79.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>МИД сообщил о давлении на российских журналистов в США</title>
+      <link>https://ria.ru/20261203/ssha-2135919322.html</link>
+      <guid>https://ria.ru/20261203/ssha-2135919322.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:25:47 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+      <enclosure url="https://cdnn21.imgria.ru/images/07e9/09/01/2038890295_0:0:2730:1536_650x0_80_0_0_7823aafd33b3be6822fe83e04f650e79.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>"ИИ-агент" объявили словом 2026 года в науке</title>
+      <link>https://ria.ru/20261203/ii-agent-2135915956.html</link>
+      <guid>https://ria.ru/20261203/ii-agent-2135915956.html</guid>
+      <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+      <pubDate>Thu, 03 Dec 2026 16:25:05 +0300</pubDate>
+      <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+      <category>Лента новостей</category>
+    </item>
+  </channel>
+</rss>
