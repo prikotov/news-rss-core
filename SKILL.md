@@ -1,10 +1,11 @@
 ---
 name: news-rss-core
 description: "Шесть финансовых RSS-лент (Интерфакс, ТАСС, РИА Новости, ПРАЙМ, РБК, Коммерсантъ) в SQLite-кэше навыка с поиском по словам, датам и источникам. Применяй, когда нужны свежие новости по компании, тикеру, событию или теме за период; поиск по сайтам с датами и аналитикой — навыки отдельных источников (interfax-core, kommersant-core), настроения инвесторов — smartlab-core."
+package: https://github.com/prikotov/news-rss-core
 license: MIT
 version: 0.1.0
 updated: 2026-12-03 19:10 UTC
-hash: aee81ac3f391793257b19836ebdbc802742a8f7d8cb386d6f9f28008b0984a89
+hash: f6d21e3d6d01eabcaec11a2eedbe64a96592937041aa75196aefb4af948d40d5
 ---
 
 # News RSS Core
